@@ -16,7 +16,5 @@ Route::get('/contact', function () {
     return view('contact');
 });
 
-Route::get('/brands', [BrandController::class, 'index']);
-Route::get('/brands/{id}', [BrandController::class, 'show']);
-Route::get('/sneakers', [SneakerController::class, 'index']);
-Route::get('/sneakers/{id}', [SneakerController::class, 'show']);
+Route::resource('/brands', BrandController::class);
+Route::resource('/sneakers', SneakerController::class);
