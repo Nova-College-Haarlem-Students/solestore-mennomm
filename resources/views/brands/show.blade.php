@@ -1,15 +1,7 @@
-<!DOCTYPE html>
-<html lang="nl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $brand->name }}</title>
-</head>
-<body>
+<x-layout title="brands-detailpagina">
     <h1>{{ $brand->name }}</h1>
     <p>{{ $brand->country }}</p>
     <p>{{ $brand->description }}</p>
 
     <a href="/brands">← Terug naar alle categorieën</a>
-</body>
-</html>
+</x-layout>
