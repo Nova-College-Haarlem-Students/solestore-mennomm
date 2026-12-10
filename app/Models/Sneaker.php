@@ -13,4 +13,8 @@ class Sneaker extends Model
         'release_year',
         'description',
     ];
+public function brands()
+{
+    return $this->belongsTo(Brand::class);
 }
+    }
