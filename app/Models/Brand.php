@@ -8,7 +8,7 @@ class Brand extends Model
 {
  protected $fillable = ['name', 'country', 'description'];
 
- public function sneaker()
+ public function sneakers()
  {
     return $this->HasMany(Sneaker::class);
  }

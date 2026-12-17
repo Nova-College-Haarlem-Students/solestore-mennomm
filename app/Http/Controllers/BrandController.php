@@ -11,8 +11,8 @@ class BrandController extends Controller
 
         return view('brands.index', compact('brands'));
     }
-public function show($id){
-    $brand = Brand::findorfail($id);
+public function show(Brand $brand){
+    $brand ->load('sneakers');
     return view('brands.show', compact('brand'));
 }
     }
